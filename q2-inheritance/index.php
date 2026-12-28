@@ -3,6 +3,9 @@ declare(strict_types=1);
 // Name: Ackah Anthony Yamekeh | ID: 22472709 | Question 2
 
 require_once __DIR__ . '/Product.php';
+require_once __DIR__ . '/FoodItem.php';
+require_once __DIR__ . '/ElectronicItem.php';
+require_once __DIR__ . '/SmartPhone.php';
 
 $rice = new FoodItem('Jasmine Rice 5kg', 120, 'FD-001', '2027-06-30');
 $milk = new FoodItem('Fresh Milk 1L', 25, 'FD-002', '2026-12-01');
